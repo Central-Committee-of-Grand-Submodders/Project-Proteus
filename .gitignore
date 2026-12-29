@@ -228,8 +228,16 @@ luac.out
 
 
 ### Custom
-# Custom ignore rules can be added below this line
+# Alamo Engine Tools
 .aetswg/
 *.pgproj
+
+# Text datassembler logs
+*buildlog*
+
+# Binaries
 Data/*.dll
 Data/*.exe
+
+# Other
+.emmyrc.json
