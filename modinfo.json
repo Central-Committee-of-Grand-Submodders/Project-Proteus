@@ -1,4 +1,26 @@
 {
   "name": "Project_Proteus",
-  "version": "2.0.0"
+  "version": "2.0.0",
+  "summary": "Overhauls the Minor Warlords with new factions, heroes, and units.",
+  "dependencies": [
+    {
+      "modtype": 1,
+      "identifier": "1125571106"
+    }
+  ],
+  "steamdata": {
+    "publishedfileid": "3711433343",
+    "contentfolder": ".",
+    "visibility": 0,
+    "title": "Project Proteus (EaWX Submod | TR 3.5)",
+    "tags": [
+      "Single Player",
+      "Campaign",
+      "FOC",
+      "EaWX",
+      "TR",
+      "Thrawn's Revenge",
+      "Submod"
+    ]
+  }
 }
