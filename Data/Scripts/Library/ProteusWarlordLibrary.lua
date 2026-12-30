@@ -826,7 +826,7 @@ return {
 			HeroList = {"Kedler_Eleos", "Jedselk_Team", "Amara_Jedselk_Team", "Tyionsis_Cex_Team"},
 			UnlockList = {
 				-- Space	
-				"Customs_Corvette", "Consular_Refit", "Tartan_Patrol_Cruiser", "Super_Transport_VI_Tender", "Carrack_Cruiser", "Marauder_Cruiser", "Strike_Interdictor",
+				"Customs_Corvette", "Consular_Refit", "Super_Transport_VI_Tender", "Carrack_Cruiser", "Marauder_Cruiser", "Strike_Interdictor",
 				"Imperial_DHC", "Proficient_Tender", "Broadside_Cruiser", "Heavy_Strike_Cruiser", "Victory_I_Fleet_Star_Destroyer", "Victory_II_Star_Destroyer",
 				"Imperial_I_Star_Destroyer", "Imperial_I_Star_Destroyer_Carrier", "Acclamator_Battleship",
 				"Sorannan_Star_Destroyer", "Bellator_Star_Dreadnought",
